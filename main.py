@@ -7,7 +7,7 @@ import psycopg2  # Клиент PostgreSQL
 from fastapi import FastAPI, HTTPException  # FastAPI и HTTP-исключения
 from pydantic import BaseModel, Field  # Валидация и описание схем
 from psycopg2.extras import RealDictCursor  # Курсор, возвращающий dict
-
+from starlette_prometheus import PrometheusMiddleware, Prometheus
 
 app = FastAPI()  # Инициализация приложения FastAPI
 
